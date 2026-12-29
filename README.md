@@ -10,6 +10,6 @@ The repository contains six HTML page artifacts covering service introduction, m
 
 HTML, CSS, frontend design, information architecture and customer journey design. The files are portfolio artifacts; live deployment status and conversion outcomes are not asserted here.
 
-Read the [website case study](https://github.com/thedarklordswife/alex-analytics-portfolio/blob/main/case-studies/serenity-website.md) and explore the [technical portfolio](https://github.com/thedarklordswife/alex-analytics-portfolio).
+Read the [website case study](https://github.com/alexlangenderfer/professional-portfolio/blob/main/case-studies/serenity-website.md) and explore the [technical portfolio](https://github.com/alexlangenderfer/professional-portfolio).
 
 The associated member-facing and internal business applications remain private.
