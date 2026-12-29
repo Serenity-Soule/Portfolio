@@ -1,6 +1,6 @@
 # Serenity Soule | Website Portfolio
 
-An independent website project conceived, designed, authored and developed by Alexandria Langenderfer as part of the Serenity Soule venture.
+Serenity Soule was an original business venture founded by Alexandria Langenderfer, its sole creator and developer. She originated the business concept and model, authored its content, and built its digital ecosystem herself, including this website. It was not developed for an external client.
 
 ## Website pages
 
